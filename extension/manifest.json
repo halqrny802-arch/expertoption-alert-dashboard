@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "ExpertOption Sentiment Alerts",
+  "version": "1.0.0",
+  "description": "Read-only sentiment alerts for the ExpertOption page and dashboard.",
+  "permissions": ["notifications"],
+  "host_permissions": ["https://app.expertoption.com/*"],
+  "externally_connectable": {
+    "matches": ["https://halqrny802-arch.github.io/*"]
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://app.expertoption.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

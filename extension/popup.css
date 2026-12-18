@@ -1,0 +1,37 @@
+body {
+  width: 280px;
+  margin: 0;
+  color: #172033;
+  font: 14px/1.5 system-ui, sans-serif;
+}
+
+main {
+  padding: 14px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+#status {
+  color: #586174;
+}
+
+.reading {
+  display: flex;
+  justify-content: space-between;
+  padding: 7px 0;
+  border-bottom: 1px solid #e6e9ef;
+}
+
+.signal {
+  margin: 12px 0;
+  font-weight: 700;
+}
+
+.notice {
+  margin-bottom: 0;
+  color: #7a3d00;
+  font-size: 12px;
+}

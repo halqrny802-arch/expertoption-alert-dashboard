@@ -1,2 +1,18 @@
-# expertoption-alert-dashboard
-Read-only ExpertOption sentiment alert dashboard and browser bridge extension; no trade execution.
+# ExpertOption Sentiment Alerts
+
+لوحة الويب: https://halqrny802-arch.github.io/expertoption-alert-dashboard/
+
+إضافة Chrome/Edge للقراءة فقط، مع لوحة ويب تعرض نسب Call/Put والتنبيهات. لا تفتح صفقات، ولا تطلب بيانات الدخول. تنتقل النسب من الإضافة إلى اللوحة داخل المتصفح فقط، ولا تُرفع إلى خادم.
+
+عتبة 65% تجريبية وليست استراتيجية مختبرة أو وعدًا بالربح. قد تتوقف القراءة إذا غيّرت ExpertOption تصميم صفحتها.
+
+## التثبيت والاستخدام
+
+1. نزّل ZIP للمستودع من **Code → Download ZIP** وفك ضغطه.
+2. افتح `chrome://extensions` في Chrome أو `edge://extensions` في Edge.
+3. فعّل **Developer mode**، ثم اختر **Load unpacked** وحدد مجلد `extension`.
+4. انسخ معرّف الإضافة من بطاقة الإضافة في صفحة الإضافات.
+5. افتح رابط لوحة الويب، والصق المعرّف، ثم اختر **اتصال**.
+6. افتح `https://app.expertoption.com` في تبويب آخر واتركه مفتوحًا.
+
+ابدأ بالحساب التجريبي. التنبيهات للعرض فقط وليست توصية مالية.

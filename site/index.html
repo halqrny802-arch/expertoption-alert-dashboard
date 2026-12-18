@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b33">
+    <title>تنبيهات ExpertOption</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="top">
+        <div class="brand">EO <span>تنبيهات</span></div>
+        <span class="tag">قراءة فقط</span>
+      </header>
+
+      <section class="hero">
+        <p class="eyebrow">لوحة متابعة تجريبية</p>
+        <h1>تابع نسب السوق.<br><span>وقرّر بنفسك.</span></h1>
+        <p class="intro">تعرض اللوحة نسب Call وPut من صفحة ExpertOption المفتوحة في متصفحك. لا تنفّذ صفقات ولا تطلب كلمة مرورك.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="connection-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">الربط</p>
+            <h2 id="connection-title">اتصل بإضافة المتصفح</h2>
+          </div>
+          <span id="connection-indicator" class="indicator" aria-label="حالة الاتصال"></span>
+        </div>
+        <label for="extension-id">معرّف الإضافة</label>
+        <div class="connect-row">
+          <input id="extension-id" autocomplete="off" spellcheck="false" placeholder="الصق المعرّف من chrome://extensions">
+          <button id="connect" type="button">اتصال</button>
+        </div>
+        <p id="status" class="status" role="status">ثبّت الإضافة أولًا، ثم الصق معرّفها هنا.</p>
+      </section>
+
+      <section class="readings" aria-label="نسب السوق">
+        <article class="reading call">
+          <span>CALL</span>
+          <strong id="call-value">—</strong>
+          <small>نسبة المعروض</small>
+        </article>
+        <article class="reading put">
+          <span>PUT</span>
+          <strong id="put-value">—</strong>
+          <small>نسبة المعروض</small>
+        </article>
+      </section>
+
+      <section class="signal-panel">
+        <p class="eyebrow">الحالة</p>
+        <h2 id="signal">بانتظار بيانات الصفحة</h2>
+        <p>عتبة التنبيه التجريبية: <strong>65%</strong></p>
+      </section>
+
+      <footer>
+        <p><strong>تنبيه مهم:</strong> هذه النسب ليست نسبة نجاح ولا توصية تداول. لا يوجد ما يثبت أن الإشارة مربحة. جرّب على الحساب التجريبي ولا تخاطر بأموال لا تتحمل خسارتها.</p>
+        <p class="privacy">القراءات تنتقل بين الإضافة وهذه الصفحة داخل متصفحك فقط.</p>
+      </footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
